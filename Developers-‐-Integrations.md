@@ -58,7 +58,7 @@ There is some specific cases that demand specific `error` messages:
 
 **Retrying** - When a party receives a response where the `failed` field is `true`, the corresponding request should not be resent. It is up to the party processing the request to attempt and retry as it deems necessary before returning an error.
 
-**Timeouts** - If a sender does not receive a response within a reasonable period of time, an identical request may be resent. Likewise, if the receiving party has already seen a packet with the same ID recently, it is suggested to retransmit the same response as before without reinvoking the command.
+**Timeouts** - If a sender does not receive a response within a reasonable period of time, an identical request may be resent. Likewise, if the receiving party has already seen a packet with the same ID recently, it is suggested to retransmit the same response as before without reinvoking the command. However, if the receiver was already aware of the request but hadn't yet finished command execution, it can simply ignore the duplicate packet.
 
 ## List of Client commands
 
