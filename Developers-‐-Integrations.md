@@ -18,11 +18,6 @@ To communicate, all requests and responses should follow a protocol. This protoc
 
 When a new connection is opened, the standard WebSocket handshake is performed with no additional steps. However, Barricade may include an Authorization header with Bearer token (if provided with one).
 
-### Characteristics
-- Everything is in JSON
-- All requests should be acknowledged with a response
-- Responses may be received out-of-order
-- 
 ### Requests
 All requests are in JSON. They contain an `id` field, which contains an integer unique to that packet within the scope of its sender and the connection. Typically a simple counter starting at 0 can be used, since it is no issue for the client and server to use the same IDs in their requests.
 
@@ -55,6 +50,10 @@ When a request is correctly received but cannot be executed, the receiving party
 
 There is some specific cases that demand specific `error` messages:
 - A `command` is sent that the receiver does not recognize: `No such command`
+- A `ban_players` command is only partially successful: `Could not ban all players`
+  - Should still include a `ban_ids` field for the players that were successfully banned.
+- An `unban_players` command is only partially successful: `Could not unban all players`
+  - Should still include a `ban_ids` field for the players that were successfully unbanned.
 
 **Retrying** - When a party receives a response where the `failed` field is `true`, the corresponding request should not be resent. It is up to the party processing the request to attempt and retry as it deems necessary before returning an error.
 
