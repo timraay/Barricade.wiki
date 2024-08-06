@@ -22,7 +22,10 @@ Now that Barricade recognizes you as a Server Owner, you are in theory ready to 
 While technically optional, Barricade assumes you link your community up with either Community RCON or Battlemetrics so that it can conveniently help you manage your bans. You only need one of them, not both.
 
 ### 3a. Integrating with Community RCON
-> You need to have Community RCON set up and have an account with Staff permissions (a.k.a. being able to manage users). Community RCON supports Barricade integration as of v10.0.0.
+
+> [!IMPORTANT]
+> You need to have Community RCON set up and have an account with Staff permissions (a.k.a. being able to manage users). Community RCON supports Barricade integration as of v10.0.1.
+
 1. Go to your Community RCON's `/admin` page
 2. Click on the `Add` button next to `Django API Keys`
 3. Copy the value in the `Api Key` field
@@ -34,7 +37,10 @@ While technically optional, Barricade assumes you link your community up with ei
 9. Submit the form
 
 ### 3b. Integrating with Battlemetrics
-> You need to have an active Battlemetrics RCON subscription in order to use this integration.
+
+> [!IMPORTANT]
+> You need to have an active Battlemetrics RCON, RCON+, or Enterprise subscription in order to use this integration. You need permissions to manage bans and ban lists.
+
 1. Go to the [Battlemetrics Developers page](https://www.battlemetrics.com/developers)
 2. Click on the `New Token` button next to `Personal Access Tokens`
 3. Select all `Ban Lists` and `Bans` permissions
