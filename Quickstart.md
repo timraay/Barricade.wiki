@@ -6,6 +6,7 @@ Barricade is a service provided free of charge. You do not have to acquire your 
 
 ## Prerequisites
 - A Discord server in which you have Manage Server permissions
+- One or more running HLL servers that you own
 
 ## 1. Enrolling as server owner
 Before being able to work with Barricade, you will first need to be approved. If you already have a Server Owner role over on the HLL Hosting Discord you can skip this step.
