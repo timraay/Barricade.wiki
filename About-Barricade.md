@@ -1,5 +1,3 @@
-# About Barricade
-
 Hello! This is Barricade, a service used by community admins to keep malicious players out of their servers. Barricade aims to protect communities by streamlining the process of sharing evidence between each other, as well as protect all players, not just from those trying to ruin their experience, but also by providing them with a fair and transparent system that allows for second chances.
 
 ## How it works
@@ -12,7 +10,7 @@ A key aspect of Barricade is that once a report is revoked, it will make sure al
 
 Once a community makes the decision to accept a report, they are not bound to it. Players can still reach out and get unbanned from individual servers. A  Barricade ban can be revoked in its entirety if enough communities accept an appeal.
 
-To learn more about how you can start using Barricade as a community, refer to [the Quickstart page](/quickstart).
+To learn more about how you can start using Barricade as a community, refer to [the Quickstart page](/timraay/Barricade/wiki/Quickstart).
 
 ## Contact
 
