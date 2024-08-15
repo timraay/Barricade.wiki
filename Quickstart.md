@@ -1,23 +1,24 @@
-# Getting started with Barricade
-
 This is a guide for HLL server owners looking to start using Barricade to protect their servers.
 
 Barricade is a service provided free of charge. You do not have to acquire your own hardware, nor do you have to have any knowledge in IT to get going.
 
 ## Prerequisites
-- A Discord server in which you have Manage Server permissions
+- A Discord server with Manage Server permissions
 - One or more running HLL servers that you own
+- Either of the following;
+  - A [Community RCON](https://github.com/MarechJ/hll_rcon_tool) instance with Staff permissions
+  - A [Battlemetrics RCON](https://battlemetrics.com/rcon) subscription with permission to manage bans and ban lists
 
 ## 1. Enrolling as server owner
 Before being able to work with Barricade, you will first need to be approved. If you already have a Server Owner role over on the HLL Hosting Discord you can skip this step.
-1. Join the [HLL Hosting & Divisions Bunker](https://discord.gg/Pm5WfhB) Discord
+1. Join the [HLL Hosting & Divisions Bunker](https://discord.gg/bhAfvwJPWw) Discord
 2. Go to the **#hosting-area-signup** channel and follow the instructions there
 3. Wait until you are given the Server Owner role
 
 ## 2. Adding Barricade to your Discord server
 Now that Barricade recognizes you as a Server Owner, you are in theory ready to start submitting reports. However, let's also make sure you are receiving reports and can efficiently deal with them.
 1. [Invite the Barricade bot](/timraay/Bunker/wiki/Quickstart) (TODO: Update link) to your own Discord server
-2. Go to the channel you want to receive reports in and type `/set-reports-channel`
+2. Go to the channel you want to receive reports in and type `/config reports-channel`
 
 ## 3. Connecting to your game servers
 While technically optional, Barricade assumes you link your community up with either Community RCON or Battlemetrics so that it can conveniently help you manage your bans. You only need one of them, not both.
@@ -56,4 +57,4 @@ While technically optional, Barricade assumes you link your community up with ei
 
 ***
 
-You are now fully set up! Also see the [How To-page](/timraay/Bunker/wiki/How-To) for more information on how to use Barricade.
+You are now fully set up! Also see the [Guides page](/timraay/Bunker/wiki/Guides) for more information on how to use Barricade.
