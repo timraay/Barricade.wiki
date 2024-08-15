@@ -9,3 +9,5 @@
 
 **Legal**
 * [ToS & PP](https://github.com/timraay/Barricade/wiki)
+
+<br>
