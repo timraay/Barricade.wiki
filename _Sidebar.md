@@ -5,7 +5,7 @@
 * [Guides](https://github.com/timraay/Barricade/wiki/Guides)
 
 ### **Developers**
-* [Integrations](https://github.com/timraay/Barricade/wiki/Developers---Integrations)
+* [Custom Integrations](https://github.com/timraay/Barricade/wiki/Developers---Integrations)
 * [REST API](https://github.com/timraay/Barricade/wiki/Developers---REST-API)
 
 ### **Legal**
