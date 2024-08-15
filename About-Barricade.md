@@ -14,4 +14,4 @@ To learn more about how you can start using Barricade as a community, refer to [
 
 ## Contact
 
-Barricade is organized through [HLL Hosting & Divisions Bunker Discord server](https://discord.gg) (TODO: Add link). For any user questions please ask there.
+Barricade is organized through [HLL Hosting & Divisions Bunker Discord server](https://discord.gg/bhAfvwJPWw). For any user questions please ask there.
