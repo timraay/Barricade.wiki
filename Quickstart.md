@@ -17,7 +17,7 @@ Before being able to work with Barricade, you will first need to be approved. If
 
 ## 2. Adding Barricade to your Discord server
 Now that Barricade recognizes you as a Server Owner, you are in theory ready to start submitting reports. However, let's also make sure you are receiving reports and can efficiently deal with them.
-1. [Invite the Barricade bot](/timraay/Bunker/wiki/Quickstart) (TODO: Update link) to your own Discord server
+1. [Invite the Barricade bot](https://discord.com/oauth2/authorize?client_id=1190718626286813244) to your own Discord server
 2. Go to the channel you want to receive reports in and type `/config reports-channel`
 
 ## 3. Connecting to your game servers
@@ -26,7 +26,7 @@ While technically optional, Barricade assumes you link your community up with ei
 ### 3a. Integrating with Community RCON
 
 > [!IMPORTANT]
-> You need to have Community RCON set up and have an account with Staff permissions (a.k.a. being able to manage users). Community RCON supports Barricade integration as of v10.0.1.
+> You need to have Community RCON set up and have an account with Staff permissions (a.k.a. being able to manage users). Community RCON supports Barricade integration as of v10.0.0.
 
 1. Go to your Community RCON's `/admin` page
 2. Click on the `Add` button next to `Django API Keys`
@@ -48,7 +48,7 @@ While technically optional, Barricade assumes you link your community up with ei
 3. Select all `Ban Lists` and `Bans` permissions
 4. Click on the `Create Token` button at the bottom
 5. Copy your newly generated token
-6. In Discord, run the `/manage-integrations` command
+6. In Discord, run the `/config integrations` command
 7. Click on the `Add integration...` button and select `Battlemetrics`
 9. Next to `API Key`, fill in the key from step 5 that you copied
 10. Go to https://www.battlemetrics.com/rcon/orgs and select your organization
