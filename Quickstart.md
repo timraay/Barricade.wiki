@@ -32,7 +32,7 @@ While technically optional, Barricade assumes you link your community up with ei
 2. Click on the `Add` button next to `Django API Keys`
 3. Copy the value in the `Api Key` field
 4. Optionally add a note, then press `SAVE`
-5. In Discord, run the `/manage-integrations` command
+5. In Discord, run the `/config integrations` command
 6. Click on the `Add integration...` button and select `Community RCON`
 7. Next to `API URL`, fill in the link to your API, which is likely of format `http://<address>:<port>/api` or `https://<domain>.<com>/api` but should always end with `/api`
 8. Next to `API Key`, fill in the key from step 3 that you copied
