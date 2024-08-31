@@ -12,7 +12,7 @@ Barricade is a service provided free of charge. You do not have to acquire your 
 ## 1. Enrolling as server owner
 Before being able to work with Barricade, you will first need to be approved. If you already have a Server Owner role over on the HLL Hosting Discord you can skip this step.
 1. Join the [HLL Hosting & Divisions Bunker](https://discord.gg/bhAfvwJPWw) Discord
-2. Go to the **#hosting-area-signup** channel and follow the instructions there
+2. Go to the [**#hosting-area-access**](https://discord.com/channels/337451974549307392/1275524649094217819) channel and follow the instructions there
 3. Wait until you are given the Server Owner role
 
 ## 2. Adding Barricade to your Discord server
