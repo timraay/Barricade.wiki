@@ -18,7 +18,10 @@ Before being able to work with Barricade, you will first need to be approved. If
 ## 2. Adding Barricade to your Discord server
 Now that Barricade recognizes you as a Server Owner, you are in theory ready to start submitting reports. However, let's also make sure you are receiving reports and can efficiently deal with them.
 1. [Invite the Barricade bot](https://discord.com/oauth2/authorize?client_id=1190718626286813244) to your own Discord server
-2. Go to the channel you want to receive reports in and type `/config reports-channel`
+2. Use the `/config reports-channel` command to specify what channel to receive reports in.
+> [!CAUTION]
+> Please make sure that this channel is **private** and can only be seen by your admins.
+3. Use the `/config admin-role` command to specify which role users must have to be able to (un)ban players.
 
 ## 3. Connecting to your game servers
 While technically optional, Barricade assumes you link your community up with either Community RCON or Battlemetrics so that it can conveniently help you manage your bans. You only need one of them, not both.
