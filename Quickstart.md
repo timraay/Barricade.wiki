@@ -29,7 +29,7 @@ While technically optional, Barricade assumes you link your community up with ei
 ### 3a. Integrating with Community RCON
 
 > [!IMPORTANT]
-> You need to have Community RCON set up and have an account with Staff permissions (a.k.a. being able to manage users). Community RCON supports Barricade integration as of v10.0.0.
+> You need to have Community RCON set up and have an account with Staff permissions (a.k.a. being able to manage users). Community RCON supports Barricade integration as of v10.0.0, but it is recommended you upgrade to v10.4.0 or higher.
 
 1. Go to your Community RCON's `/admin` page
 2. Click on the `Add` button next to `Django API Keys`
@@ -40,6 +40,8 @@ While technically optional, Barricade assumes you link your community up with ei
 7. Next to `API URL`, fill in the link to your API, which is likely of format `http://<address>:<port>/api` or `https://<domain>.<com>/api` but should always end with `/api`
 8. Next to `API Key`, fill in the key from step 3 that you copied
 9. Submit the form
+
+![image](https://github.com/user-attachments/assets/2810f6cf-fe45-48c4-87c3-ed5a92bfcbf2)
 
 ### 3b. Integrating with Battlemetrics
 
@@ -57,6 +59,14 @@ While technically optional, Barricade assumes you link your community up with ei
 10. Go to https://www.battlemetrics.com/rcon/orgs and select your organization
 11. Next to `Organization URL`, copy and paste your browser's URL
 12. Submit the form
+
+> [!CAUTION]
+> Unlike Community RCON, the Battlemetrics integration will not be able to send you alerts whenever reported players join your server. For that, you will need to also connect Community RCON.
+>
+> However, having two active ban lists might not be desired. To work around that, after having set up the Community RCON integration, go to all your CRCON's blacklists, locate the list used by Barricade, and set its affected servers to none.
+>
+> ![image](https://github.com/user-attachments/assets/f21370eb-2d84-46a3-8aef-e515a7f50dcd)
+
 
 ***
 
