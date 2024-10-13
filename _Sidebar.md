@@ -3,6 +3,7 @@
 * [About](https://github.com/timraay/Barricade/wiki/About-Barricade)
 * [Quickstart](https://github.com/timraay/Barricade/wiki/Quickstart)
 * [Guides](https://github.com/timraay/Barricade/wiki/Guides)
+* [FAQ](https://github.com/timraay/Barricade/wiki/Frequently-Asked-Questions)
 
 ### **Developers**
 * [Custom Integrations](https://github.com/timraay/Barricade/wiki/Developers-%E2%80%90-Integrations)
