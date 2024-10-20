@@ -30,19 +30,28 @@ If you're here, you've likely been referred by Barricade because an integration 
 > **Required permissions**
 > - Ban Lists
 >   - Create new ban lists (`ban-list:create`)
+>     - _Can be limited to your organization_
 >   - View ban lists (`ban-list:read`)
+>     - _Can be limited to your organization_
 > - Bans
 >   - Add new bans (`ban:create`)
+>     - _Can be limited to your ban list_
 >   - Edit existing bans (`ban:edit`)
+>     - _Can be limited to your ban list_
 >   - Permanently delete bans (`ban:delete`)
+>     - _Can be limited to your ban list_
 >   - View, search, and list bans (`ban:read`)
+>     - _Can be limited to your ban list_
 > - RCON
 >   - View RCON information (`rcon:read`)
+>     - _Can be limited to any combination of individual servers or organizations_
 >
 > **Optional permissions**
 > - Triggers
 >   - Create new triggers (`trigger:create`)
+>     - _Can be limited to your organization_
 >   - View existing triggers (`trigger:read`)
+>     - _Can be limited to your organization_
 
 > [!NOTE]
 > Optional permissions are permissions that are currently unused but might become necessary in the future. It is up to you whether you want to add them now or down the line.
