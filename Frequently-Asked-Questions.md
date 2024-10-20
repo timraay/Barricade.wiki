@@ -35,7 +35,6 @@ If you're here, you've likely been referred by Barricade because an integration 
 >     - _Can be limited to your organization_
 > - Bans
 >   - Add new bans (`ban:create`)
->     - _Can be limited to your ban list_
 >   - Edit existing bans (`ban:edit`)
 >     - _Can be limited to your ban list_
 >   - Permanently delete bans (`ban:delete`)
