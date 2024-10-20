@@ -39,6 +39,36 @@ When a report is deleted, the players are automatically unbanned from all commun
 
 Reports can also be indirectly deleted by other communities. Namely, if enough communities decide to not ban or unban a player. The exact conditions required for this to happen are yet to be decided.
 
-## Reviewing reports and banning players
+## Battlemetrics: Advanced permission configuration
 
+This guide assumes you have gone through the **Quickstart** and have set up a Battlemetrics integration. After your Battlemetrics integration is enabled and Barricade will create a ban list, you can narrow down the permisisons even further, by limiting Barricade's access strictly to that ban list and/or your organization.
 
+This is not necessary for Barricade to function properly, however, it is more secure: Should the API key be compromised, stricter scopes will mean less damage an attacker can do.
+
+The process will be comparable to the original setup, but with a few notable differences: We will be more specific with the scopes we require, and instead of creating a new integration, we will modify the token of the existing one.
+
+1. Go to the [Battlemetrics Developers page](https://www.battlemetrics.com/developers)
+2. Click on the New Token button next to Personal Access Tokens
+3. Grant all of the [permissions listed in the FAQ](https://github.com/timraay/Barricade/wiki/Frequently-Asked-Questions#battlemetrics) and **be sure to limit them by organization or ban list where applicable!**
+
+![image](https://github.com/user-attachments/assets/a79ec9bd-e868-4f8c-a1c1-b6c304fc2ef9)
+
+> [!IMPORTANT]
+> Only limit scopes by organization or ban list if the FAQ explicitly mentions you can do so for any given scope. Unexpected use of scope limits will lead to validation errors later.
+
+4. Click on the Create Token button at the bottom
+5. Copy your newly generated token
+6. In Discord, run the `/config integrations` command
+7. Click on the `Reconfigure...` button next to your Battlemetrics integration
+8. Replace the API Key with the key from step 5
+9. Submit the form
+10. Go back to the [Battlemetrics Developers page](https://www.battlemetrics.com/developers) and delete the old API key
+
+## Battlemetrics: Disabling player alerts for individual servers
+
+> [!NOTE]
+> If you want to disable player alerts altogether, use the `/config disable alerts-channel` command instead. Disabling player alerts for individual servers is currently not possible with Community RCON integrations.
+
+Barricade will monitor your Hell Let Loose servers for connected players. If a player joins that has been reported, you will receive an alert to review the evidence. However, in some cases, you may want to exclude servers from this behavior to not receive any alerts from them, for instance event servers.
+
+To do this, you need to limit which servers you grant Barricade access to: If Barricade doesn't have access to a server, it won't be monitoring it either. The guide above explains how to limit permissions. You want to limit the `View RCON information` permission ("scope") to the subset of servers you want to receive alerts from.
