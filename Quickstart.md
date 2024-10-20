@@ -50,7 +50,7 @@ While technically optional, Barricade assumes you link your community up with ei
 
 1. Go to the [Battlemetrics Developers page](https://www.battlemetrics.com/developers)
 2. Click on the `New Token` button next to `Personal Access Tokens`
-3. Select all `Ban Lists` and `Bans` permissions
+3. Select all `Ban Lists` and `Bans` permissions, as well as `View RCON information` under `RCON`
 4. Click on the `Create Token` button at the bottom
 5. Copy your newly generated token
 6. In Discord, run the `/config integrations` command
