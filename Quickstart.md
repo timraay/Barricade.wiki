@@ -60,14 +60,6 @@ While technically optional, Barricade assumes you link your community up with ei
 11. Next to `Organization URL`, copy and paste your browser's URL
 12. Submit the form
 
-> [!CAUTION]
-> Unlike Community RCON, the Battlemetrics integration will not be able to send you alerts whenever reported players join your server. For that, you will need to also connect Community RCON.
->
-> However, having two active ban lists might not be desired. To work around that, after having set up the Community RCON integration, go to all your CRCON's blacklists, locate the list used by Barricade, and set its affected servers to none.
->
-> ![image](https://github.com/user-attachments/assets/f21370eb-2d84-46a3-8aef-e515a7f50dcd)
-
-
 ***
 
 You are now fully set up! Also see the [Guides page](/timraay/Bunker/wiki/Guides) for more information on how to use Barricade.
