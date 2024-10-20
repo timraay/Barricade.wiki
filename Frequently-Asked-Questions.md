@@ -44,7 +44,7 @@ If you're here, you've likely been referred by Barricade because an integration 
 >     - _Can be limited to your ban list_
 > - RCON
 >   - View RCON information (`rcon:read`)
->     - _Can be limited to any combination of individual servers or organizations_
+>     - _Can be limited to individual servers_
 >
 > **Optional permissions**
 > - Triggers
