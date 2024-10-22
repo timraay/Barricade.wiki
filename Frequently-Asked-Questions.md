@@ -35,15 +35,16 @@ If you're here, you've likely been referred by Barricade because an integration 
 >     - _Can be limited to your organization_
 > - Bans
 >   - Add new bans (`ban:create`)
+>     - _Can be limited to your organization_
 >   - Edit existing bans (`ban:edit`)
->     - _Can be limited to your ban list_
+>     - _Can be limited to your organization_
 >   - Permanently delete bans (`ban:delete`)
->     - _Can be limited to your ban list_
+>     - _Can be limited to your organization_
 >   - View, search, and list bans (`ban:read`)
->     - _Can be limited to your ban list_
+>     - _Can be limited to your organization_
 > - RCON
 >   - View RCON information (`rcon:read`)
->     - _Can be limited to individual servers_
+>     - _Can be limited to your organization_
 >
 > **Optional permissions**
 > - Triggers
