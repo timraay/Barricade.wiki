@@ -66,9 +66,12 @@ The process will be comparable to the original setup, but with a few notable dif
 
 ## Battlemetrics: Disabling player alerts for individual servers
 
+> [!IMPORTANT]
+> **This feature is currently disabled due to an issue**
+
 > [!NOTE]
 > If you want to disable player alerts altogether, use the `/config disable alerts-channel` command instead. Disabling player alerts for individual servers is currently not possible with Community RCON integrations.
 
-Barricade will monitor your Hell Let Loose servers for connected players. If a player joins that has been reported, you will receive an alert to review the evidence. However, in some cases, you may want to exclude servers from this behavior to not receive any alerts from them, for instance event servers.
+~~Barricade will monitor your Hell Let Loose servers for connected players. If a player joins that has been reported, you will receive an alert to review the evidence. However, in some cases, you may want to exclude servers from this behavior to not receive any alerts from them, for instance event servers.~~
 
-To do this, you need to limit which servers you grant Barricade access to: If Barricade doesn't have access to a server, it won't be monitoring it either. The guide above explains how to limit permissions. You want to limit the `View RCON information` permission ("scope") to the subset of servers you want to receive alerts from.
+~~To do this, you need to limit which servers you grant Barricade access to: If Barricade doesn't have access to a server, it won't be monitoring it either. The guide above explains how to limit permissions. You want to limit the `View RCON information` permission ("scope") to the subset of servers you want to receive alerts from.~~
