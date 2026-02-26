@@ -25,6 +25,7 @@ If you're here, you've likely been referred by Barricade because an integration 
 > - Can create blacklists (`can_add_blacklist_records`)
 > - Can delete blacklist records (`can_change_blacklist_records`)
 > - Can view available blacklists (`can_delete_blacklist_records`)
+> - View the detailed player profile page (`can_view_player_profile`)
 
 ### Battlemetrics
 > **Required permissions**
