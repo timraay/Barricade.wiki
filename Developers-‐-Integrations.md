@@ -23,7 +23,7 @@ All requests are in JSON. They contain an `id` field, which contains an integer 
 
 Furthermore a request contains a `request` field, which specifies what task is expected from the opposing party. The client and server each have different commands that they can send. Additional arguments can be provided in the optional `payload` field, which when present must be a JSON object. The arguments required depend on the command and can be found further below.
 
-```js
+```ts
 {
   id: number,
   request: string,
@@ -36,7 +36,7 @@ A request should always go paired with a response. A response can be linked to a
 
 A response may use the `response` field to include additional data, which like the request's `payload` field, is an optional JSON object. There also exists a `failed` field, but for more info on that see **Error Handling**.
 
-```js
+```ts
 {
   id: number,
   request: null,
@@ -63,7 +63,7 @@ There is some specific cases that demand specific `error` messages:
 
 > ### **`ban_players`**
 **Payload:**
-```js
+```ts
 {
   player_ids: {
     [player_id: string]: string | null
@@ -76,7 +76,7 @@ There is some specific cases that demand specific `error` messages:
 }
 ```
 **Response:**
-```js
+```ts
 {
   ban_ids: {
     [player_id: string]: string
@@ -94,7 +94,7 @@ If not all players could be banned, their IDs should not be returned and the res
 
 > ### **`unban_players`**
 **Payload:**
-```
+```ts
 {
   ban_ids: string[],
   config: {
@@ -104,7 +104,7 @@ If not all players could be banned, their IDs should not be returned and the res
 }
 ```
 **Response:**
-```
+```ts
 {
   ban_ids: string[]
 }
@@ -117,7 +117,7 @@ Returns only the ban IDs of the bans which were successfully removed. If a playe
 
 > ### **`new_report`**
 **Payload:**
-```
+```ts
 {
   created_at: string($iso-8601),
   body: string,
@@ -145,7 +145,7 @@ Expects all of the report's details. Does not return anything.
 
 > ### **`scan_players`**
 **Payload:**
-```
+```ts
 {
   player_ids: string[]
 }
