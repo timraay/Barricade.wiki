@@ -4,7 +4,7 @@ Integrations are a key Barricade concept. They allow communities to link Barrica
 
 ## Implementing a custom integration
 
-Integrations are associated with a community, and only the owner is priviliged enough to manage their community's integrations. Integrations are managed through Barricade. To connect (or disconnect) one, use the `/manage-integrations` command.
+Integrations are associated with a community, and only the owner is priviliged enough to manage their community's integrations. Integrations are managed through Barricade. To connect (or disconnect) one, use the `/config integrations` command.
 
 ### Client vs. Server
 
@@ -69,6 +69,7 @@ There is some specific cases that demand specific `error` messages:
     [player_id: string]: string | null
   },
   config: {
+    game: "HLL" | "HLLV",  // Added in v1.4
     banlist_id: string | null,
     reason: string
   }
@@ -97,6 +98,7 @@ If not all players could be banned, their IDs should not be returned and the res
 {
   ban_ids: string[],
   config: {
+    game: "HLL" | "HLLV",  // Added in v1.4
     banlist_id: string | null
   }
 }
@@ -121,10 +123,13 @@ Returns only the ban IDs of the bans which were successfully removed. If a playe
   body: string,
   reasons: string[],
   attachment_urls: string[],
+  game: "HLL" | "HLLV",  // Added in v1.4
+  server_type: "PC" | "Console" | "Crossplay",  // Added in v1.4
   players: {
     player_id: string,
     player_name: string,
-    bm_rcon_url: string | null
+    bm_rcon_url: string | null,
+    platform: "Steam" | "Epic Games" | "Xbox" | "PlayStation" | null  // Added in v1.4
   }[]
 }
 ```
