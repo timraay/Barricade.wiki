@@ -147,11 +147,12 @@ Expects all of the report's details. Does not return anything.
 **Payload:**
 ```ts
 {
-  player_ids: string[]
+  player_ids: string[],
+  game: "HLL" | "HLLV" = "HLL"  // Added in v1.4
 }
 ```
 **Response:** `null`
 
 Instructs Barricade to check if any of the given players are banned. If so, a warning will be sent to the community's admins with references to all reports made against the player.
 
-RCON services are recommended to use this command every time a player joins to ensure reported players do not join a server unnoticed.
+RCON services are recommended to use this command every time a player joins to ensure reported players do not join a server unnoticed. The `game` field corresponds to the game that the player(s) tried to join. For backwards compatibility, this defaults to `"HLL"`.
