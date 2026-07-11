@@ -14,6 +14,19 @@ When a report is made, each community individually decides whether to ban the pl
 
 In normal circumstances, only the existing owner can transfer ownership. Should the existing owner not be available to do so, please reach out to Barricade staff over on Discord.
 
+## I have multiple servers. Do I need to add multiple integrations?
+
+Generally, you should only add a single integration.
+
+When you connect an integration, Barricade will be able to access all the game servers that are connected to it.
+
+You should only use multiple integrations if:
+- You have multiple Battlemetrics organisations.
+- You have [two separate Community RCON installations](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances).
+- Not all servers use the same RCON tool.
+
+
+
 ## What permissions do integrations require?
 
 If you're here, you've likely been referred by Barricade because an integration you've tried to configure has warned you about your API key not providing Barricade with the right permissions.
